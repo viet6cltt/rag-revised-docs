@@ -1,0 +1,114 @@
+Loading BGE-M3 model...
+
+================================================================================
+Dataset: datasets/timelyrag_law_dataset_v2.jsonl
+  probe -> items:3000
+Total queries: 3000, Total docs: 30000
+
+=== BM25 (baseline) ===
+
+[BM25 (baseline)]
+Recall@10:   0.2342
+Hit@10:      0.2903
+Precision@10:0.0340
+NDCG@10:     0.1744
+MAP@10:      0.1363
+
+=== BGE-M3 Dense (baseline) ===
+
+[BGE-M3 Dense (baseline)]
+Recall@10:   0.2289
+Hit@10:      0.2787
+Precision@10:0.0325
+NDCG@10:     0.1709
+MAP@10:      0.1353
+
+=== BM25 + TimeRerank (auto-α vs best-α) ===
+
+[BM25 + TimeRerank (auto-α)]
+Recall@10:   0.2403
+Hit@10:      0.2980
+Precision@10:0.0349
+NDCG@10:     0.1873
+MAP@10:      0.1505
+
+[BM25 + TimeRerank (best-α)]
+Recall@10:   0.2536
+Hit@10:      0.3140
+Precision@10:0.0366
+NDCG@10:     0.2145
+MAP@10:      0.1810
+
+=== Dense + TimeRerank (auto-α vs best-α) ===
+
+[Dense + TimeRerank (auto-α)]
+Recall@10:   0.2304
+Hit@10:      0.2817
+Precision@10:0.0327
+NDCG@10:     0.1781
+MAP@10:      0.1439
+
+[Dense + TimeRerank (best-α)]
+Recall@10:   0.2501
+Hit@10:      0.3057
+Precision@10:0.0352
+NDCG@10:     0.2064
+MAP@10:      0.1731
+
+================================================================================
+Per-dataset results (summary dict):
+
+datasets/timelyrag_law_dataset_v2.jsonl
+  BM25: {'hit': 0.29033333333333333, 'recall': 0.23420555555555558, 'precision': 0.03403333333333333, 'ndcg': 0.17443742375434337, 'map': 0.13631441798941799}
+  BGE: {'hit': 0.2786666666666667, 'recall': 0.22891666666666666, 'precision': 0.0325, 'ndcg': 0.17090266390093203, 'map': 0.13526541005291007}
+  BM25+TimeRerank(auto): {'hit': 0.298, 'recall': 0.24034444444444444, 'precision': 0.0349, 'ndcg': 0.1872719932740662, 'map': 0.15051025132275134}
+  BM25+TimeRerank(best): {'hit': 0.314, 'recall': 0.25356666666666666, 'precision': 0.036566666666666664, 'ndcg': 0.2145109184985723, 'map': 0.18097969576719575}
+  Dense+TimeRerank(auto): {'hit': 0.2816666666666667, 'recall': 0.23041666666666666, 'precision': 0.0327, 'ndcg': 0.17810816352112185, 'map': 0.14386514550264548}
+  Dense+TimeRerank(best): {'hit': 0.30566666666666664, 'recall': 0.2500833333333333, 'precision': 0.03523333333333333, 'ndcg': 0.2063737771012787, 'map': 0.17309695767195765}
+
+================================================================================
+Macro averages across datasets:
+
+[Macro Avg - BM25]
+Recall@10:   0.2342
+Hit@10:      0.2903
+Precision@10:0.0340
+NDCG@10:     0.1744
+MAP@10:      0.1363
+
+[Macro Avg - BGE]
+Recall@10:   0.2289
+Hit@10:      0.2787
+Precision@10:0.0325
+NDCG@10:     0.1709
+MAP@10:      0.1353
+
+[Macro Avg - BM25+TimeRerank(auto)]
+Recall@10:   0.2403
+Hit@10:      0.2980
+Precision@10:0.0349
+NDCG@10:     0.1873
+MAP@10:      0.1505
+
+[Macro Avg - BM25+TimeRerank(best)]
+Recall@10:   0.2536
+Hit@10:      0.3140
+Precision@10:0.0366
+NDCG@10:     0.2145
+MAP@10:      0.1810
+
+[Macro Avg - Dense+TimeRerank(auto)]
+Recall@10:   0.2304
+Hit@10:      0.2817
+Precision@10:0.0327
+NDCG@10:     0.1781
+MAP@10:      0.1439
+
+[Macro Avg - Dense+TimeRerank(best)]
+Recall@10:   0.2501
+Hit@10:      0.3057
+Precision@10:0.0352
+NDCG@10:     0.2064
+MAP@10:      0.1731
+
+✅ Log saved at /kaggle/working/results_full/law/retrieval_results_20261114_150953.log

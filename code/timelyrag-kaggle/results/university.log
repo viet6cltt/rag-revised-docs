@@ -1,0 +1,114 @@
+Loading BGE-M3 model...
+
+================================================================================
+Dataset: datasets/timelyrag_university_dataset_v2.jsonl
+  probe -> items:3000
+Total queries: 3000, Total docs: 30000
+
+=== BM25 (baseline) ===
+
+[BM25 (baseline)]
+Recall@10:   0.2353
+Hit@10:      0.3150
+Precision@10:0.0390
+NDCG@10:     0.1955
+MAP@10:      0.1551
+
+=== BGE-M3 Dense (baseline) ===
+
+[BGE-M3 Dense (baseline)]
+Recall@10:   0.1964
+Hit@10:      0.2657
+Precision@10:0.0316
+NDCG@10:     0.1727
+MAP@10:      0.1414
+
+=== BM25 + TimeRerank (auto-α vs best-α) ===
+
+[BM25 + TimeRerank (auto-α)]
+Recall@10:   0.2368
+Hit@10:      0.3183
+Precision@10:0.0394
+NDCG@10:     0.2058
+MAP@10:      0.1673
+
+[BM25 + TimeRerank (best-α)]
+Recall@10:   0.2505
+Hit@10:      0.3403
+Precision@10:0.0412
+NDCG@10:     0.2460
+MAP@10:      0.2132
+
+=== Dense + TimeRerank (auto-α vs best-α) ===
+
+[Dense + TimeRerank (auto-α)]
+Recall@10:   0.1967
+Hit@10:      0.2660
+Precision@10:0.0315
+NDCG@10:     0.1726
+MAP@10:      0.1413
+
+[Dense + TimeRerank (best-α)]
+Recall@10:   0.2122
+Hit@10:      0.2893
+Precision@10:0.0335
+NDCG@10:     0.2136
+MAP@10:      0.1878
+
+================================================================================
+Per-dataset results (summary dict):
+
+datasets/timelyrag_university_dataset_v2.jsonl
+  BM25: {'hit': 0.315, 'recall': 0.2352611111111111, 'precision': 0.03903333333333333, 'ndcg': 0.19552553920356552, 'map': 0.15510079365079366}
+  BGE: {'hit': 0.26566666666666666, 'recall': 0.19638888888888886, 'precision': 0.031566666666666666, 'ndcg': 0.17271672598596258, 'map': 0.14138974867724868}
+  BM25+TimeRerank(auto): {'hit': 0.31833333333333336, 'recall': 0.23684444444444444, 'precision': 0.039433333333333334, 'ndcg': 0.20582040956051817, 'map': 0.16732903439153438}
+  BM25+TimeRerank(best): {'hit': 0.3403333333333333, 'recall': 0.2505111111111111, 'precision': 0.0412, 'ndcg': 0.2459559051329608, 'map': 0.21321316137566138}
+  Dense+TimeRerank(auto): {'hit': 0.266, 'recall': 0.19672222222222224, 'precision': 0.0315, 'ndcg': 0.17256039728201625, 'map': 0.14133154761904762}
+  Dense+TimeRerank(best): {'hit': 0.28933333333333333, 'recall': 0.2122222222222222, 'precision': 0.033466666666666665, 'ndcg': 0.21359755242684858, 'map': 0.18782261904761904}
+
+================================================================================
+Macro averages across datasets:
+
+[Macro Avg - BM25]
+Recall@10:   0.2353
+Hit@10:      0.3150
+Precision@10:0.0390
+NDCG@10:     0.1955
+MAP@10:      0.1551
+
+[Macro Avg - BGE]
+Recall@10:   0.1964
+Hit@10:      0.2657
+Precision@10:0.0316
+NDCG@10:     0.1727
+MAP@10:      0.1414
+
+[Macro Avg - BM25+TimeRerank(auto)]
+Recall@10:   0.2368
+Hit@10:      0.3183
+Precision@10:0.0394
+NDCG@10:     0.2058
+MAP@10:      0.1673
+
+[Macro Avg - BM25+TimeRerank(best)]
+Recall@10:   0.2505
+Hit@10:      0.3403
+Precision@10:0.0412
+NDCG@10:     0.2460
+MAP@10:      0.2132
+
+[Macro Avg - Dense+TimeRerank(auto)]
+Recall@10:   0.1967
+Hit@10:      0.2660
+Precision@10:0.0315
+NDCG@10:     0.1726
+MAP@10:      0.1413
+
+[Macro Avg - Dense+TimeRerank(best)]
+Recall@10:   0.2122
+Hit@10:      0.2893
+Precision@10:0.0335
+NDCG@10:     0.2136
+MAP@10:      0.1878
+
+✅ Log saved at /kaggle/working/results_full/university/retrieval_results_20261114_161131.log

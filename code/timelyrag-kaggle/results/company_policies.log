@@ -1,0 +1,114 @@
+Loading BGE-M3 model...
+
+================================================================================
+Dataset: datasets/timelyrag_company_policies_dataset_v2.jsonl
+  probe -> items:3000
+Total queries: 3000, Total docs: 30000
+
+=== BM25 (baseline) ===
+
+[BM25 (baseline)]
+Recall@10:   0.2176
+Hit@10:      0.3433
+Precision@10:0.0523
+NDCG@10:     0.2260
+MAP@10:      0.1823
+
+=== BGE-M3 Dense (baseline) ===
+
+[BGE-M3 Dense (baseline)]
+Recall@10:   0.1763
+Hit@10:      0.2923
+Precision@10:0.0412
+NDCG@10:     0.1970
+MAP@10:      0.1622
+
+=== BM25 + TimeRerank (auto-α vs best-α) ===
+
+[BM25 + TimeRerank (auto-α)]
+Recall@10:   0.2070
+Hit@10:      0.3313
+Precision@10:0.0497
+NDCG@10:     0.2111
+MAP@10:      0.1669
+
+[BM25 + TimeRerank (best-α)]
+Recall@10:   0.2227
+Hit@10:      0.3667
+Precision@10:0.0534
+NDCG@10:     0.2647
+MAP@10:      0.2259
+
+=== Dense + TimeRerank (auto-α vs best-α) ===
+
+[Dense + TimeRerank (auto-α)]
+Recall@10:   0.1634
+Hit@10:      0.2770
+Precision@10:0.0380
+NDCG@10:     0.1813
+MAP@10:      0.1470
+
+[Dense + TimeRerank (best-α)]
+Recall@10:   0.1772
+Hit@10:      0.3140
+Precision@10:0.0414
+NDCG@10:     0.2324
+MAP@10:      0.2029
+
+================================================================================
+Per-dataset results (summary dict):
+
+datasets/timelyrag_company_policies_dataset_v2.jsonl
+  BM25: {'hit': 0.3433333333333333, 'recall': 0.21758333333333332, 'precision': 0.052333333333333336, 'ndcg': 0.22598153322025916, 'map': 0.18227476631393297}
+  BGE: {'hit': 0.29233333333333333, 'recall': 0.1762722222222222, 'precision': 0.0412, 'ndcg': 0.19698974925566418, 'map': 0.1622125}
+  BM25+TimeRerank(auto): {'hit': 0.3313333333333333, 'recall': 0.20698888888888886, 'precision': 0.0497, 'ndcg': 0.21106233602636243, 'map': 0.1669346384479718}
+  BM25+TimeRerank(best): {'hit': 0.36666666666666664, 'recall': 0.22273333333333334, 'precision': 0.053366666666666666, 'ndcg': 0.2647299144184726, 'map': 0.2258594246031746}
+  Dense+TimeRerank(auto): {'hit': 0.277, 'recall': 0.16344444444444442, 'precision': 0.03796666666666667, 'ndcg': 0.18134853745974056, 'map': 0.14701701940035272}
+  Dense+TimeRerank(best): {'hit': 0.314, 'recall': 0.17719999999999997, 'precision': 0.04136666666666666, 'ndcg': 0.23237202194708811, 'map': 0.20286884920634918}
+
+================================================================================
+Macro averages across datasets:
+
+[Macro Avg - BM25]
+Recall@10:   0.2176
+Hit@10:      0.3433
+Precision@10:0.0523
+NDCG@10:     0.2260
+MAP@10:      0.1823
+
+[Macro Avg - BGE]
+Recall@10:   0.1763
+Hit@10:      0.2923
+Precision@10:0.0412
+NDCG@10:     0.1970
+MAP@10:      0.1622
+
+[Macro Avg - BM25+TimeRerank(auto)]
+Recall@10:   0.2070
+Hit@10:      0.3313
+Precision@10:0.0497
+NDCG@10:     0.2111
+MAP@10:      0.1669
+
+[Macro Avg - BM25+TimeRerank(best)]
+Recall@10:   0.2227
+Hit@10:      0.3667
+Precision@10:0.0534
+NDCG@10:     0.2647
+MAP@10:      0.2259
+
+[Macro Avg - Dense+TimeRerank(auto)]
+Recall@10:   0.1634
+Hit@10:      0.2770
+Precision@10:0.0380
+NDCG@10:     0.1813
+MAP@10:      0.1470
+
+[Macro Avg - Dense+TimeRerank(best)]
+Recall@10:   0.1772
+Hit@10:      0.3140
+Precision@10:0.0414
+NDCG@10:     0.2324
+MAP@10:      0.2029
+
+✅ Log saved at /kaggle/working/results_full/company_policies/retrieval_results_20261114_171204.log
