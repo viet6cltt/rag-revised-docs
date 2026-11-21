@@ -1,0 +1,8 @@
+{
+  "5.5":  {"date": "2019-08-26", "url": "https://s3-eu-west-1.amazonaws.com/ur-support-site/55436/99404_UR5e_User_Manual_en_Global.pdf",  "sha256": "c1857e457dfa9ba9248d0ca715cbea5aa0d79492682530a3440905d846c4602b"},
+  "5.10": {"date": "2021-02-10", "url": "https://s3-eu-west-1.amazonaws.com/ur-support-site/105234/99404_UR5e_User_Manual_en_Global.pdf", "sha256": "a535080abb019859beda258249bff3b01cc1b03cda0fc334ec17fda3c308a45e"},
+  "5.12": {"date": "2022-06-21", "url": "https://s3-eu-west-1.amazonaws.com/ur-support-site/165908/99404_UR5e_User_Manual_en_Global.pdf", "sha256": "902a697a9037e151d9701c6b01cd5d1468bfb60696f1b4eeda889a4b7b448354"},
+  "5.15": {"date": "2024-02-12", "url": "https://s3-eu-west-1.amazonaws.com/ur-support-site/216420/710-965-00_UR5e_User_Manual_en_Global.pdf", "sha256": "50118e05e4e57dc51e49521f031aea7b8b214a12a6b2f094104ff4d516838903"},
+  "5.18": {"date": "2024-09-24", "url": "https://s3-eu-west-1.amazonaws.com/ur-support-site/231961/710-965-00_UR5e_User_Manual_en_Global.pdf", "sha256": "9fc06e35398773732f4ec6fec9f97d0b8d48f01604ce2b1aafbdbab24bef9f02"},
+  "5.24": {"date": "2025-10-15", "url": "https://s3-eu-west-1.amazonaws.com/ur-support-site/262292/710-965-00_UR5e_User_Manual_en_Global.pdf", "sha256": "1a9c0b9f5cd58b56909caf61c243cd7c5972d167c748ccf1d8c999847936652a"}
+}
