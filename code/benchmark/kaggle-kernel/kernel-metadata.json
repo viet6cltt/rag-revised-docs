@@ -1,0 +1,15 @@
+{
+ "id": "viet6cltt/ur5e-benchmark-run",
+ "title": "ur5e-benchmark-run",
+ "code_file": "ur5e_benchmark_kaggle.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "viet6cltt/faa-ad-benchmark"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}
