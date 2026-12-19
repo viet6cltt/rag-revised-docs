@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "model": "Qwen/Qwen2.5-32B-Instruct",
+  "engine": "vllm",
+  "thinking": false,
+  "max_chars": 6000,
+  "max_tokens": 2048,
+  "pipeline": true
+ },
+ "summary": {
+  "top5/plain": {
+   "n": 142,
+   "trong_dai_dung": 68,
+   "n_trong": 71,
+   "ngoai_dai_dung": 64,
+   "n_ngoai": 71,
+   "khong_doc_duoc": 0,
+   "cap_dung_ca_hai": 61,
+   "cap_ap_dung_ca_hai": 7,
+   "n_cap": 71,
+   "ngoai_dai_dung[sat ngoai dai]": "35/40",
+   "ngoai_dai_dung[trong AD khac]": "29/31"
+  },
+  "loc/plain": {
+   "n": 142,
+   "trong_dai_dung": 69,
+   "n_trong": 71,
+   "ngoai_dai_dung": 66,
+   "n_ngoai": 71,
+   "khong_doc_duoc": 0,
+   "cap_dung_ca_hai": 64,
+   "cap_ap_dung_ca_hai": 5,
+   "n_cap": 71,
+   "ngoai_dai_dung[sat ngoai dai]": "37/40",
+   "ngoai_dai_dung[trong AD khac]": "29/31"
+  },
+  "loc/tach": {
+   "n": 142,
+   "trong_dai_dung": 69,
+   "n_trong": 71,
+   "ngoai_dai_dung": 64,
+   "n_ngoai": 71,
+   "khong_doc_duoc": 0,
+   "cap_dung_ca_hai": 63,
+   "cap_ap_dung_ca_hai": 6,
+   "n_cap": 71,
+   "ngoai_dai_dung[sat ngoai dai]": "35/40",
+   "ngoai_dai_dung[trong AD khac]": "29/31"
+  }
+ },
+ "loc": {
+  "so_ad_trich": 242,
+  "loi_doc_json": {
+   "JSON loi": 7
+  },
+  "nguon_quyet_dinh_dung": 140,
+  "nguon_khong_biet": 2,
+  "trong_dai_giu_nguon": 71,
+  "ngoai_dai_bo_nguon": 70,
+  "so_ad_con_lai": {
+   "5": 9,
+   "1": 32,
+   "0": 17,
+   "3": 37,
+   "2": 32,
+   "4": 15
+  },
+  "n_trong": 71,
+  "n_ngoai": 71
+ }
+}

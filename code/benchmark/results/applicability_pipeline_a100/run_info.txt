@@ -1,0 +1,7 @@
+GPU: NVIDIA A100 80GB PCIe, vLLM 0.35.0, bf16, greedy
+=== bat dau Sat Dec 19 18:06:51 UTC 2026
+=== qwen2.5-7b-pipe bat dau Sat Dec 19 18:06:51 UTC 2026
+=== qwen2.5-7b-pipe ket thuc Sat Dec 19 18:09:59 UTC 2026, exit 0
+=== qwen2.5-32b-pipe bat dau Sat Dec 19 18:09:59 UTC 2026
+=== qwen2.5-32b-pipe ket thuc Sat Dec 19 18:26:43 UTC 2026, exit 0
+=== xong toan bo Sat Dec 19 18:26:43 UTC 2026

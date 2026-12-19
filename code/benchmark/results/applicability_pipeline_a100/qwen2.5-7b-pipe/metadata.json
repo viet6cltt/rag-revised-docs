@@ -1,0 +1,5677 @@
+{
+ "2004-21-08": [
+  {
+   "models": [
+    "190",
+    "195 (L-126A,B,C)",
+    "195A",
+    "195B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2009-13-06": [
+  {
+   "models": [
+    "PA-23",
+    "PA-23-160",
+    "PA-23-235",
+    "PA-23-250",
+    "PA-23-250 (Navy UO-1)",
+    "PA-E23-250",
+    "PA-31",
+    "PA-31-300",
+    "PA-31-325",
+    "PA-31-350",
+    "PA-31P",
+    "PA-31P-350",
+    "PA-31T",
+    "PA-31T1",
+    "PA-31T2",
+    "PA-31T3",
+    "PA-42",
+    "PA-42-720",
+    "PA-42-1000"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2011-24-02": [
+  {
+   "models": [
+    "Model GV airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model GV-SP airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     5001,
+     5308
+    ]
+   ]
+  }
+ ],
+ "2011-25-03": [
+  {
+   "models": [
+    "Learjet Inc. Model 45"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-01-11": [
+  {
+   "models": [
+    "Cirrus Design Corporation Model SR22T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-05-08": [
+  {
+   "models": [
+    "ERJ 170-100 LR",
+    "ERJ 170-100 STD",
+    "ERJ 170-100 SE",
+    "ERJ 170-100 SU",
+    "ERJ 170-200 LR",
+    "ERJ 170-200 SU",
+    "ERJ 170-200 STD"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-06-16": [
+  {
+   "models": [
+    "PC-6"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6-Hl"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/350"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/350-Hl"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/350-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/A-Hl"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/A-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/B-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/Bl-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/B2-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/B2-H4"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/C-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/Cl-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-08-16": [
+  {
+   "models": [
+    "Learjet Inc. Model 60"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-10-01": [
+  {
+   "models": [
+    "Model 427"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-10-02": [
+  {
+   "models": [
+    "Model 58"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     1931,
+     2124
+    ]
+   ]
+  },
+  {
+   "models": [
+    "Model G58"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     2125,
+     2284
+    ]
+   ]
+  }
+ ],
+ "2012-11-06": [
+  {
+   "models": [
+    "G-1159"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "G-1159A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "G-1159B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-14-08": [
+  {
+   "models": [
+    "S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-17-06": [
+  {
+   "models": [
+    "PA-24"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-24-250"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-24-260"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-18-04": [
+  {
+   "models": [
+    "Costruzioni Aeronautiche Tecnam P2006T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-18-16": [
+  {
+   "models": [
+    "Cessna Aircraft Company Model 750"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-19-06": [
+  {
+   "models": [
+    "EMBRAER Model EMB-145",
+    "EMBRAER Model EMB-145ER",
+    "EMBRAER Model EMB-145MR",
+    "EMBRAER Model EMB-145LR",
+    "EMBRAER Model EMB-145MP",
+    "EMBRAER Model EMB-145EP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "EMBRAER Model EMB-135BJ",
+    "EMBRAER Model EMB-135ER",
+    "EMBRAER Model EMB-135KE",
+    "EMBRAER Model EMB-135KL",
+    "EMBRAER Model EMB-135LR"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-21-05": [
+  {
+   "models": [
+    "Hawker Beechcraft Corporation Model G58"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-21-06": [
+  {
+   "models": [
+    "Hawker Beechcraft Corporation Model C90GTi"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-22-13": [
+  {
+   "models": [
+    "Sikorsky Aircraft Corporation (Sikorsky) Model S-76C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-23-01": [
+  {
+   "models": [
+    "Cessna Aircraft Company Model 402C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Cessna Aircraft Company Model 414A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-25-07": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GIV-X"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2012-26-16": [
+  {
+   "models": [
+    "PC-12"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-12/45"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-12/47"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-02-13": [
+  {
+   "models": [
+    "PA-28-236",
+    "PA-28-140",
+    "PA-28-150",
+    "PA-28-151",
+    "PA-28-160",
+    "PA-28-161",
+    "PA-28-180",
+    "PA-28-181",
+    "PA-28-201T",
+    "PA-28R-201",
+    "PA-28-235",
+    "PA-28R-201T",
+    "PA-28S-160",
+    "PA-28S-180",
+    "PA-28R-180",
+    "PA-28R-200",
+    "PA-28RT-201",
+    "PA-28RT-201T",
+    "PA-32-260",
+    "PA-32-301",
+    "PA-32-301T",
+    "PA-32-300",
+    "PA-32R-300",
+    "PA-32R-301T",
+    "PA-32R-301 (SP)",
+    "PA-32R-301 (HP)",
+    "PA-32RT-300",
+    "PA-32RT-300T",
+    "PA-32S-300",
+    "PA-32-301FT",
+    "PA-32-301XTC",
+    "PA-34-200",
+    "PA-34-200T",
+    "PA-34-220T",
+    "PA-44-180",
+    "PA-44-180T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-03-07": [
+  {
+   "models": [
+    "Hawker Beechcraft Corporation (Type Certificate previously held by Raytheon Aircraft Company; Beech Aircraft Corporation) Model 400A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-04-03": [
+  {
+   "models": [
+    "Cessna Model 750"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-04-09": [
+  {
+   "models": [
+    "Costruzioni Aeronautiche Tecnam P2006T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-05-14": [
+  {
+   "models": [
+    "Bell Model 412",
+    "412EP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-08-05": [
+  {
+   "models": [
+    "Cessna Aircraft Company Model 525"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-09-11": [
+  {
+   "models": [
+    "Model 500"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 501"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 550"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 551"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model S550"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 560"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 560XL"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 650"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-13-01": null,
+ "2013-13-09": [
+  {
+   "models": [
+    "Learjet Inc. Model 60"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-13-14": [
+  {
+   "models": [
+    "HH-1K",
+    "TH-1F",
+    "TH-1L",
+    "UH-1A",
+    "UH-1B",
+    "UH-1E",
+    "UH-1F",
+    "UH-1H",
+    "UH-1L",
+    "UH-1P"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "UH-1B (SW204 and SW204HP)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "UH-1H (SW205)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-14-01": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-6/B2-H4"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-14-07": [
+  {
+   "models": [
+    "Learjet Model 45"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-18-06": [
+  {
+   "models": [
+    "206A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "206B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "206L"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "206L-1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "206L-3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "206L-4"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "222"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "222B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "222U"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "230"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "407"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "427"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "430"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-19-10": [
+  {
+   "models": [
+    "PILATUS AIRCRAFT LTD. Model PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-20-02": [
+  {
+   "models": [
+    "Bell Model 230"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-20-03": [
+  {
+   "models": [
+    "Bell"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-20-05": [
+  {
+   "models": [
+    "Bell"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-20-13": [
+  {
+   "models": [
+    "Bell Model 206B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Model 206L"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-22-13": [
+  {
+   "models": [
+    "PILATUS Aircraft Ltd. Model PC-7"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2013-22-19": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GV"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GV-SP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-02-07": [
+  {
+   "models": [
+    "Costruzioni Aeronautiche Tecnam P2006T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-03-03": [
+  {
+   "models": [
+    "Cessna Aircraft Company Models 310",
+    "Cessna Aircraft Company Models 320",
+    "Cessna Aircraft Company Models 340",
+    "Cessna Aircraft Company Models 401",
+    "Cessna Aircraft Company Models 402",
+    "Cessna Aircraft Company Models 411",
+    "Cessna Aircraft Company Models 414",
+    "Cessna Aircraft Company Models 421"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-04-04": null,
+ "2014-05-15": [
+  {
+   "models": [
+    "AS332C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "AS332L"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "AS332 L1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "AS332 L2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "SA330J"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-07-04": [
+  {
+   "models": [
+    "S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-10-03": [
+  {
+   "models": [
+    "AS332L1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "EC225LP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     2600,
+     2794
+    ]
+   ]
+  }
+ ],
+ "2014-13-06": [
+  {
+   "models": [
+    "Learjet 45"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-15-08": [
+  {
+   "models": [
+    "Hawker 800XP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Hawker 850XP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Hawker 900XP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "HA",
+     156,
+     159
+    ]
+   ]
+  }
+ ],
+ "2014-15-51": [
+  {
+   "models": [
+    "Embraer S.A. Model EMB-500"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-18-01": [
+  {
+   "models": [
+    "ATR42",
+    "ATR72"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "CL-600-2B16 (604 Variant)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "CL-600-2B19 (RJ100 and RJ200)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Cessna 525"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Cessna 525A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Cessna 525B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Cessna 560"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Cessna 560XL"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Dassault Aviation Mystere-Falcon 50"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Dassault Aviation Mystere-Falcon 900"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Dassault Aviation Falcon 2000"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Dassault Aviation Falcon 2000EX"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Piaggio Aero Industries P.180 (Avanti and Avanti II)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "SAAB 2000"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-20-05": [
+  {
+   "models": [
+    "EMB-110P1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "EMB-110P2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-20-06": [
+  {
+   "models": [
+    "Model 737-600",
+    "Model 737-700",
+    "Model 737-700C",
+    "Model 737-800",
+    "Model 737-900",
+    "Model 737-900ER"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 777-200",
+    "Model 777-200LR",
+    "Model 777-300",
+    "Model 777-300ER",
+    "Model 777F"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2014-23-03": [
+  {
+   "models": [
+    "Piper"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-01-03": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-7"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-04-05": [
+  {
+   "models": [
+    "S-76A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S-76B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S-76C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S-76D"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-07-03": [
+  {
+   "models": [
+    "Cessna Aircraft Company Model 402C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Cessna Aircraft Company Model 414A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-08-04": [
+  {
+   "models": [
+    "J-3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "J3C-65"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "J3P"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "J4B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "J4F"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-11"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-12"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-14"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-15"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-16"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-17"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-18"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-18S"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-19"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-19S"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-20"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-20S"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22-108"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22-115"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22-135"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22-150"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22-160"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22S-115"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22S-135"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22S-150"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-22S-160"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-11-10": [
+  {
+   "models": [
+    "S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-12-02": [
+  {
+   "models": [
+    "Bell Model 206L-1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Model 206L-3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Model 206L-4"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-14-10": [
+  {
+   "models": [
+    "PC-12/47"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-17-02": [
+  {
+   "models": [
+    "Model 206L-4",
+    "407",
+    "427",
+    "429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-17-12": [
+  {
+   "models": [
+    "Model 500 and 501 airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 550 and 551 airplanes"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     2,
+     733
+    ],
+    [
+     "",
+     801,
+     1136
+    ]
+   ]
+  },
+  {
+   "models": [
+    "Model S550 airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 560 airplanes"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     1,
+     707
+    ],
+    [
+     "",
+     751,
+     815
+    ]
+   ]
+  },
+  {
+   "models": [
+    "Model 650 airplanes"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     200,
+     241
+    ],
+    [
+     "",
+     7001,
+     7119
+    ]
+   ]
+  }
+ ],
+ "2015-22-02": [
+  {
+   "models": [
+    "Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-24-05": [
+  {
+   "models": [
+    "PA-23-250 (Six Place) Aztec ``B''"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     2504,
+     2722
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-23-250 (Six Place)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     2505,
+     4866
+    ],
+    [
+     "",
+     7304917,
+     1000000000000
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-24-250 Comanche"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     2563,
+     3641
+    ],
+    [
+     "",
+     3643,
+     3687
+    ],
+    [
+     "",
+     4000,
+     4299
+    ],
+    [
+     "",
+     4300,
+     4782
+    ],
+    [
+     "",
+     4784,
+     4803
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-24-260 Comanche"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     2642,
+     4782
+    ],
+    [
+     "",
+     4784,
+     4803
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-24-260 Comanche ``C''"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     4783,
+     5047
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-24-400 Comanche"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     1,
+     148
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-30 Twin Comanche"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     1,
+     2000
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-31 and PA-31-300 Navajo"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     2,
+     861
+    ],
+    [
+     "",
+     7300901,
+     7300923
+    ],
+    [
+     "",
+     7300925,
+     7300927
+    ],
+    [
+     "",
+     7300929,
+     7300931
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-31P Navajo"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     1,
+     80
+    ],
+    [
+     "",
+     7300110,
+     7300115
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-39 Twin Comanche C/R"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     1,
+     155
+    ]
+   ]
+  }
+ ],
+ "2015-24-06": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVI"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-26-04": [
+  {
+   "models": [
+    "EC120B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2015-26-10": [
+  {
+   "models": [
+    "S-76A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S-76B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S-76C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2016-01-01": [
+  {
+   "models": [
+    "Piper Aircraft, Inc. Model PA-46-500TP"
+   ],
+   "all": true,
+   "bad": true,
+   "ranges": []
+  }
+ ],
+ "2016-07-01": [
+  {
+   "models": [
+    "S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2016-12-01": [
+  {
+   "models": [
+    "PC-12",
+    "PC-12/45",
+    "PC-12/47",
+    "PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2016-17-07": [
+  {
+   "models": [
+    "PILATUS Aircraft Ltd. Model PC-7"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2016-18-11": [
+  {
+   "models": [
+    "G-1159"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "G-1159A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "G-1159B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "G-IV"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "GV"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "GIV-X"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     4001,
+     4350
+    ]
+   ]
+  },
+  {
+   "models": [
+    "GV-SP"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     5001,
+     5542
+    ]
+   ]
+  }
+ ],
+ "2016-20-01": [
+  {
+   "models": [
+    "Bell Model 427"
+   ],
+   "all": false,
+   "bad": true,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Model 429"
+   ],
+   "all": false,
+   "bad": true,
+   "ranges": []
+  }
+ ],
+ "2016-21-02": [
+  {
+   "models": [
+    "Model S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2016-22-04": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GV airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GV-SP airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2016-25-28": [
+  {
+   "models": [
+    "Airbus Helicopters Model AS355NP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2016-26-04": [
+  {
+   "models": [
+    "Robinson Model R44",
+    "Robinson Model R44 II"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Robinson Model R66"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-02-06": [
+  {
+   "models": [
+    "PA-31T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-31T1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-31T2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-31T3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-31P-350"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-04-01": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVI"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-08-01": [
+  {
+   "models": [
+    "GV",
+    "GV-SP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-08-07": [
+  {
+   "models": [
+    "Learjet, Inc., Model 60"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-10-09": [
+  {
+   "models": [
+    "Model 402C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 414A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-11-16": [
+  {
+   "models": [
+    "PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-12-09": [
+  {
+   "models": [
+    "EMB-135ER",
+    "EMB-135KE",
+    "EMB-135KL",
+    "EMB-135LR"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "EMB-145",
+    "EMB-145ER",
+    "EMB-145MR",
+    "EMB-145LR",
+    "EMB-145MP",
+    "EMB-145EP",
+    "EMB-145XR"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "EMB-135BJ"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-15-05": [
+  {
+   "models": [
+    "PA-23",
+    "PA-23-160",
+    "PA-23-235",
+    "PA-23-250",
+    "PA-E23-250",
+    "PA-30"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-16-02": [
+  {
+   "models": [
+    "Model A109S"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-18-11": [
+  {
+   "models": [
+    "Model 390"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-19-01": [
+  {
+   "models": [
+    "S-76A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S-76B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S-76C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S-76D"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2017-26-05": null,
+ "2018-04-10": [
+  {
+   "models": [
+    "Pilatus Aircraft Limited Model PC-7"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-05-02": [
+  {
+   "models": [
+    "AW189"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-06-11": [
+  {
+   "models": [
+    "A36TC",
+    "B36TC"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S35",
+    "V35",
+    "V35A",
+    "V35B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-07-10": [
+  {
+   "models": [
+    "EMB-500"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "EMB-505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-09-04": [
+  {
+   "models": [
+    "G-IV"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "GIV-X"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-10-07": [
+  {
+   "models": [
+    "S-76C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-12-07": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVI"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-14-01": [
+  {
+   "models": [
+    "Piper Aircraft, Inc. Model PA-46-600TP (M600)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-14-07": [
+  {
+   "models": [
+    "Bell Helicopter Textron Canada Limited Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-18-12": [
+  {
+   "models": [
+    "AS350B",
+    "AS350B1",
+    "AS350B2",
+    "AS350B3",
+    "AS350BA"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-19-04": [
+  {
+   "models": [
+    "28"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "29"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "31"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "31A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "35A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "36"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "36A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "55"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "55B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "55C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "60"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2018-19-09": [
+  {
+   "models": [
+    "Sikorsky Model S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-05-15": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-7"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-06-04": [
+  {
+   "models": [
+    "Bell Helicopter Textron Canada Limited Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-07-02": [
+  {
+   "models": [
+    "R66"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-07-10": [
+  {
+   "models": [
+    "Dornier Luftfahrt GmbH Model 228-100",
+    "Dornier Luftfahrt GmbH Model 228-101",
+    "Dornier Luftfahrt GmbH Model 228-200",
+    "Dornier Luftfahrt GmbH Model 228-201",
+    "Dornier Luftfahrt GmbH Model 228-202",
+    "Dornier Luftfahrt GmbH Model 228-212"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Learjet Inc. Model 31A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC12"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-12/45"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-12/47"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Polskie Zaklady Lotnicze Sp. z o.o. Model PZL M28 05"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Textron Aviation Inc. (type certificate previously held by Cessna Aircraft Company) Model 560XL"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Helicopter Textron Canada Limited Model 407"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Helicopter Textron Inc. Model 412"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Helicopter Textron Inc. Model 412EP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Sikorsky Aircraft Corporation Model S-76A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Sikorsky Aircraft Corporation Model S-76-B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Sikorsky Aircraft Corporation Model S-76C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-08-51": [
+  {
+   "models": [
+    "Cirrus Design Corporation Model SF50"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-10-07": [
+  {
+   "models": [
+    "PC-6"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/350"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/350-H1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/350-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/A-H1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/A-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/B-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/B1-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/B2-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/B2-H4"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/C-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6/C1-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6-H1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PC-6-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-11-05": [
+  {
+   "models": [
+    "Bell Helicopter Textron Canada Limited Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-12-12": [
+  {
+   "models": [
+    "PA-46-600TP (M600)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-13-05": [
+  {
+   "models": [
+    "Sikorsky Aircraft Corporation Model S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-16-16": [
+  {
+   "models": [
+    "AS350B",
+    "AS350B1",
+    "AS350B2",
+    "AS350B3",
+    "AS350BA"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-18-02": [
+  {
+   "models": [
+    "AW169"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-19-03": [
+  {
+   "models": [
+    "ERJ 170-100 LR",
+    "ERJ 170-100 STD",
+    "ERJ 170-100 SE",
+    "ERJ 170-100 SU",
+    "ERJ 170-200 LR",
+    "ERJ 170-200 SU",
+    "ERJ 170-200 STD",
+    "ERJ 170-200 LL"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "ERJ 190-100 STD",
+    "ERJ 190-100 LR",
+    "ERJ 190-100 IGW",
+    "ERJ 190-200 STD",
+    "ERJ 190-200 LR",
+    "ERJ 190-200 IGW"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "ERJ 190-100 ECJ"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-20-08": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model G-IV airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GIV-X airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-21-08": [
+  {
+   "models": [
+    "E33"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "E33A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "E33C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "F33"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "G33"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "35-C33"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "35-C33A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "K35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "M35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "N35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "P35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "V35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "V35A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "36"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "F33A"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     290,
+     680
+    ]
+   ]
+  },
+  {
+   "models": [
+    "F33C"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     26,
+     128
+    ]
+   ]
+  },
+  {
+   "models": [
+    "V35B"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     9069,
+     9961
+    ]
+   ]
+  },
+  {
+   "models": [
+    "A36"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     185,
+     925
+    ]
+   ]
+  }
+ ],
+ "2019-23-09": [
+  {
+   "models": [
+    "Bell Helicopter Textron Canada Limited Model 427"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2019-23-10": [
+  {
+   "models": [
+    "E33"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "E33A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "E33C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "F33"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "G33"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "35-C33"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "35-C33A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "S35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "V35"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "V35A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "36"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "F33A"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     290,
+     680
+    ]
+   ]
+  },
+  {
+   "models": [
+    "F33C"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     26,
+     128
+    ]
+   ]
+  },
+  {
+   "models": [
+    "V35B"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     9069,
+     9961
+    ]
+   ]
+  },
+  {
+   "models": [
+    "A36"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     185,
+     925
+    ]
+   ]
+  }
+ ],
+ "2020-02-18": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Models GVI",
+    "Gulfstream Aerospace Corporation Models GVII-G500",
+    "Gulfstream Aerospace Corporation Models GVII-G600"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-03-50": [
+  {
+   "models": [
+    "Cirrus Design Corporation (Cirrus) Model SF50"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-11-01": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVI airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-11-04": [
+  {
+   "models": [
+    "Learjet Inc. Model 60"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-11-06": [
+  {
+   "models": [
+    "PC-6",
+    "PC-6/350",
+    "PC-6/350-H1",
+    "PC-6/350-H2",
+    "PC-6/A",
+    "PC-6/A-H1",
+    "PC-6/A-H2",
+    "PC-6/B-H2",
+    "PC-6/B1-H2",
+    "PC-6/B2-H2",
+    "PC-6/B2-H4",
+    "PC-6/C-H2",
+    "PC-6/C1-H2",
+    "PC-6-H1",
+    "PC-6-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-16-19": [
+  {
+   "models": [
+    "Sikorsky Aircraft Corporation Model S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-18-11": [
+  {
+   "models": [
+    "MBB-BK 117 A-3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "MBB-BK 117 A-4"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "MBB-BK 117 B-1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "MBB-BK 117 B-2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "MBB-BK 117 C-1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-19-04": [
+  {
+   "models": [
+    "AB139"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "AW139"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-19-07": [
+  {
+   "models": [
+    "AW169"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-19-09": [
+  {
+   "models": [
+    "AW169"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "AW189"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-20-06": [
+  {
+   "models": [
+    "Bell Helicopter Textron Canada Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-21-02": [
+  {
+   "models": [
+    "Airbus Canada Limited Partnership (type certificate previously held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Model BD-500-1A10 and BD-500-1A11 airplanes."
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Airbus SAS Model A330-200 and A330-300 series airplanes."
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "The Boeing Company Model DC-9-81 (MD-81) airplanes, and Model 737 series airplanes."
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "MHI RJ Aviation ULC (type certificate previously held by Bombardier, Inc.) Model CL-600-2B19 (Regional Jet Series 100 & 440) airplanes, Model CL-600-2C10 (Regional Jet Series 700, 701 & 702) airplanes, and Model CL-600-2C11 (Regional Jet Series 550) airplanes."
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "De Havilland Aircraft of Canada Limited (type certificate previously held by Bombardier, Inc.) Model DHC-8-400 series airplanes."
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Embraer S.A. Model ERJ 170-100 STD airplanes, and Model ERJ 190-100 STD, -300, and -400 airplanes."
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Saab AB, Saab Aeronautics (formerly known as Saab AB, Saab Aeronautics) Model SAAB 2000 airplanes."
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-21-22": [
+  {
+   "models": [
+    "180",
+    "180A",
+    "180B",
+    "180C",
+    "180D",
+    "180E",
+    "180F",
+    "180G",
+    "180H",
+    "180J",
+    "180K",
+    "182",
+    "182A",
+    "182B",
+    "182C",
+    "182D",
+    "185",
+    "185A",
+    "185B",
+    "185C",
+    "185D",
+    "185E",
+    "A185E",
+    "A185F"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-21-23": [
+  {
+   "models": [
+    "PC-12",
+    "PC-12/45",
+    "PC-12/47",
+    "PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-22-05": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-12/47E"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     1300,
+     1944
+    ],
+    [
+     "",
+     1720,
+     1720
+    ]
+   ]
+  }
+ ],
+ "2020-22-17": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-24"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-23-04": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G500"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G600"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-24-06": [
+  {
+   "models": [
+    "525",
+    "525A",
+    "525B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-25-11": [
+  {
+   "models": [
+    "EC120B"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "EC130B4"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-26-05": [
+  {
+   "models": [
+    "Textron Aviation Inc. (Type Certificate previously held by Cessna Aircraft Company) Model 560XL"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2020-26-13": [
+  {
+   "models": [
+    "S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-01-05": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-24"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-03-13": [
+  {
+   "models": [
+    "Bell Textron Canada Limited (type certificate previously held by Bell Helicopter Textron Canada Limited) Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-04-03": [
+  {
+   "models": [
+    "PC-24"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-04-06": [
+  {
+   "models": [
+    "PC-7"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-04-10": [
+  {
+   "models": [
+    "Model 208"
+   ],
+   "all": true,
+   "bad": true,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 208B"
+   ],
+   "all": true,
+   "bad": true,
+   "ranges": []
+  }
+ ],
+ "2021-04-12": [
+  {
+   "models": [
+    "R66"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-06-04": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GV"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-06-06": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-08-18": [
+  {
+   "models": [
+    "S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-09-02": [
+  {
+   "models": [
+    "PA-46-350P (Malibu Mirage)"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     4622041,
+     4622041
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-46-500TP (Malibu Meridian)"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     4697020,
+     4697020
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-46-350P (Malibu Mirage)",
+    "PA-46R-350T (Malibu Matrix)",
+    "PA-46-500TP (Malibu Meridian)"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-10-17": [
+  {
+   "models": [
+    "Mooney International Corporation Model M20V"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-10-28": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-24"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-11-08": [
+  {
+   "models": [
+    "PC-6",
+    "PC-6-H1",
+    "PC-6-H2",
+    "PC-6/350",
+    "PC-6/350-H1",
+    "PC-6/350-H2",
+    "PC-6/A",
+    "PC-6/A-H1",
+    "PC-6/A-H2",
+    "PC-6/B-H2",
+    "PC-6/B1-H2",
+    "PC-6/B2-H2",
+    "PC-6/B2-H4",
+    "PC-6/C-H2",
+    "PC-6/C1-H2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-11-19": [
+  {
+   "models": [
+    "Model 505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-13-13": [
+  {
+   "models": [
+    "AW189"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-13-15": [
+  {
+   "models": [
+    "Bell Textron Canada Limited (type certificate previously held by Bell Helicopter Textron Canada Limited) Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-15-03": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G500"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-16-02": [
+  {
+   "models": [
+    "SA330J",
+    "AS332C",
+    "AS332L",
+    "AS332L1",
+    "AS332L2",
+    "EC225LP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-16-12": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-19-16": [
+  {
+   "models": [
+    "SA330J",
+    "AS332C",
+    "AS332L",
+    "AS332L1",
+    "AS332L2",
+    "EC225LP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-19-17": [
+  {
+   "models": [
+    "Sikorsky Aircraft Corporation Model S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-20-11": [
+  {
+   "models": [
+    "Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-20-18": [
+  {
+   "models": [
+    "AW119 MKII"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-22-02": [
+  {
+   "models": [
+    "AB139"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "AW139"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-22-07": [
+  {
+   "models": [
+    "Airbus SAS Model A318 series",
+    "Airbus SAS Model A319 series",
+    "Airbus SAS Model A320 series",
+    "Airbus SAS Model A321 series",
+    "Airbus SAS Model A330-200 series",
+    "Airbus SAS Model A330-200 freighter series",
+    "Airbus SAS Model A330-300 series",
+    "Airbus SAS Model A330-800 series",
+    "Airbus SAS Model A330-900 series",
+    "Airbus SAS Model A340-200 series",
+    "Airbus SAS Model A340-300 series",
+    "Airbus SAS Model A340-500 series",
+    "Airbus SAS Model A340-600 series",
+    "Airbus SAS Model A350-941",
+    "Airbus SAS Model AS350-1041",
+    "Airbus SAS Model A380-841",
+    "Airbus SAS Model A380-842",
+    "Airbus SAS Model A380-861"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Airbus Helicopters Model AS332C",
+    "Airbus Helicopters Model AS332C1",
+    "Airbus Helicopters Model AS332L",
+    "Airbus Helicopters Model AS332L1",
+    "Airbus Helicopters Model AS332L2",
+    "Airbus Helicopters Model AS-365N2",
+    "Airbus Helicopters Model AS 365 N3",
+    "Airbus Helicopters Model EC 155B",
+    "Airbus Helicopters Model EC155B1",
+    "Airbus Helicopters Model EC225LP",
+    "Airbus Helicopters Model SA330J",
+    "Airbus Helicopters Model SA-365C",
+    "Airbus Helicopters Model SA-365C1",
+    "Airbus Helicopters Model SA-365C2",
+    "Airbus Helicopters Model SA-365N",
+    "Airbus Helicopters Model SA-365N1",
+    "Airbus Helicopters Model SA-366G1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135P1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135P2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135P2+",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135P3",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135T1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135T2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135T2+",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135T3",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 A-1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 A-3",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 A-4",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 B-1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 B-2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 C-1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 C-2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 D-2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 D-3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "ATR--GIE Avions de Transport Régional Model ATR42-200",
+    "ATR--GIE Avions de Transport Régional Model ATR42-300",
+    "ATR--GIE Avions de Transport Régional Model ATR42-320",
+    "ATR--GIE Avions de Transport Régional Model ATR42-500",
+    "ATR--GIE Avions de Transport Régional Model ATR72-101",
+    "ATR--GIE Avions de Transport Régional Model ATR72-102",
+    "ATR--GIE Avions de Transport Régional Model ATR72-201",
+    "ATR--GIE Avions de Transport Régional Model ATR72-202",
+    "ATR--GIE Avions de Transport Régional Model ATR72-211",
+    "ATR--GIE Avions de Transport Régional Model ATR72-212",
+    "ATR--GIE Avions de Transport Régional Model ATR72-212A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Leonardo S.p.a. Model AB139",
+    "Leonardo S.p.a. Model AB412",
+    "Leonardo S.p.a. Model AB412 EP",
+    "Leonardo S.p.a. Model AW139",
+    "Leonardo S.p.a. Model AW169",
+    "Leonardo S.p.a. Model AW189"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PZL Swidnik S.A. Model PZL W-3A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-23-11": [
+  {
+   "models": [
+    "Learjet 40"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Learjet 45"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Learjet 70"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Learjet 75"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-24-04": [
+  {
+   "models": [
+    "Bell 505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-24-15": [
+  {
+   "models": [
+    "Model 206L-1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 206L-3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 206L-4"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-24-21": [
+  {
+   "models": [
+    "EMB-500"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "EMB-505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-25-11": [
+  {
+   "models": [
+    "PA-23-250"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-26-01": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2021-26-21": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-24"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-01-03": [
+  {
+   "models": [
+    "Airbus Helicopters Model AS332C",
+    "Airbus Helicopters Model AS332C1",
+    "Airbus Helicopters Model AS332L",
+    "Airbus Helicopters Model AS332L1",
+    "Airbus Helicopters Model AS332L2",
+    "Airbus Helicopters Model AS-365N2",
+    "Airbus Helicopters Model AS 365 N3",
+    "Airbus Helicopters Model EC 155B",
+    "Airbus Helicopters Model EC155B1",
+    "Airbus Helicopters Model EC225LP",
+    "Airbus Helicopters Model SA330J",
+    "Airbus Helicopters Model SA-365C1",
+    "Airbus Helicopters Model SA-365C2",
+    "Airbus Helicopters Model SA-365N",
+    "Airbus Helicopters Model SA-365N1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135P1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135P2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135P2+",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135P3",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135T1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135T2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135T2+",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model EC135T3",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK117 A-1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK117 A-3",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK117 A-4",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK117 B-1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK117 B-2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK117 C-1",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK117 C-2",
+    "Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK117 D-2"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Leonardo S.p.a. Model AB139",
+    "Leonardo S.p.a. Model AB412",
+    "Leonardo S.p.a. Model AB412 EP",
+    "Leonardo S.p.a. Model AW139",
+    "Leonardo S.p.a. Model AW169",
+    "Leonardo S.p.a. Model AW189"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PZL-Swidnik S.A Model PZL W-3A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-02-01": [
+  {
+   "models": [
+    "Sikorsky Aircraft Corporation Model S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-03-04": [
+  {
+   "models": [
+    "DHC-6-1",
+    "DHC-6-100",
+    "DHC-6-200",
+    "DHC-6-300",
+    "DHC-6-400"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-04-06": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-06-10": [
+  {
+   "models": [
+    "Model 777-200 series"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 777-300 series"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-07-04": [
+  {
+   "models": [
+    "PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-07-14": [
+  {
+   "models": [
+    "DHC-6-400"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-08-11": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-09-07": [
+  {
+   "models": [
+    "Model 429"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-09-13": [
+  {
+   "models": [
+    "PA-34-200"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-10-01": [
+  {
+   "models": [
+    "PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-10-03": [
+  {
+   "models": [
+    "DHC-6-1",
+    "DHC-6-100",
+    "DHC-6-200",
+    "DHC-6-300",
+    "DHC-6-400"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-11-04": [
+  {
+   "models": [
+    "S-92A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-11-10": [
+  {
+   "models": [
+    "Piper Aircraft, Inc. Model PA-46-600TP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-11-12": [
+  {
+   "models": [
+    "DHC-6-1",
+    "DHC-6-100",
+    "DHC-6-200",
+    "DHC-6-300",
+    "DHC-6-400"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-11-19": [
+  {
+   "models": [
+    "Bell Textron Inc. Model 212"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Textron Inc. Model 412"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Textron Inc. Model 412CF"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Textron Inc. Model 412EP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-19-11": [
+  {
+   "models": [
+    "P2006T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-19-12": [
+  {
+   "models": [
+    "Robinson Model R44",
+    "Robinson Model R44 II"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Robinson Model R66"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-21-16": [
+  {
+   "models": [
+    "Gulfstream G150"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-23-02": [
+  {
+   "models": [
+    "Bell Textron Canada Limited (type certificate previously held by Bell Helicopter Textron Canada Limited) Model 407"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-24-08": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2022-27-08": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 407"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-04-20": [
+  {
+   "models": [
+    "Cirrus"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-05-16": [
+  {
+   "models": [
+    "GTSIO-520-C",
+    "GTSIO-520-D",
+    "GTSIO-520-H",
+    "GTSIO-520-K",
+    "GTSIO-520-L",
+    "GTSIO-520-M",
+    "GTSIO-520-N",
+    "GTSIO-520-S"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "IO-360-A",
+    "IO-360-AB",
+    "IO-360-AF",
+    "IO-360-C",
+    "IO-360-CB",
+    "IO-360-D",
+    "IO-360-DB",
+    "IO-360-E",
+    "IO-360-ES",
+    "IO-360-G",
+    "IO-360-GB",
+    "IO-360-H",
+    "IO-360-HB",
+    "IO-360-J",
+    "IO-360-JB",
+    "IO-360-K",
+    "IO-360-KB"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "IO-470-A",
+    "IO-470-C",
+    "IO-470-D",
+    "IO-470-E",
+    "IO-470-F",
+    "IO-470-G",
+    "IO-470-H",
+    "IO-470-J",
+    "IO-470-K",
+    "IO-470-L",
+    "IO-470-LO",
+    "IO-470-M",
+    "IO-470-N",
+    "IO-470-P",
+    "IO-470-R",
+    "IO-470-S",
+    "IO-470-T",
+    "IO-470-U",
+    "IO-470-V",
+    "IO-470-VO"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "IO-520-A",
+    "IO-520-B",
+    "IO-520-BA",
+    "IO-520-BB",
+    "IO-520-C",
+    "IO-520-CB",
+    "IO-520-D",
+    "IO-520-E",
+    "IO-520-F",
+    "IO-520-J",
+    "IO-520-K",
+    "IO-520-L",
+    "IO-520-M",
+    "IO-520-MB"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "IO-550-A",
+    "IO-550-B",
+    "IO-550-C",
+    "IO-550-D",
+    "IO-550-E",
+    "IO-550-F",
+    "IO-550-G",
+    "IO-550-L",
+    "IO-550-N",
+    "IO-550-P",
+    "IO-550-R"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "LTSIO-360-E",
+    "LTSIO-360-EB",
+    "LTSIO-360-KB",
+    "LTSIO-360-RB"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "LTSIO-520-AE"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "O-470-A",
+    "O-470-B",
+    "O-470-E",
+    "O-470-G",
+    "O-470-H",
+    "O-470-J",
+    "O-470-K",
+    "O-470-L",
+    "O-470-M",
+    "O-470-N",
+    "O-470-R",
+    "O-470-S",
+    "O-470-T",
+    "O-470-U",
+    "O-470-V",
+    "O-470-U"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "TSIO-360-A",
+    "TSIO-360-AB",
+    "TSIO-360-B",
+    "TSIO-360-BB",
+    "TSIO-360-C",
+    "TSIO-360-CB",
+    "TSIO-360-D",
+    "TSIO-360-DB",
+    "TSIO-360-E",
+    "TSIO-360-EB",
+    "TSIO-360-F",
+    "TSIO-360-FB",
+    "TSIO-360-G",
+    "TSIO-360-GB",
+    "TSIO-360-H",
+    "TSIO-360-HB",
+    "TSIO-360-JB",
+    "TSIO-360-KB",
+    "TSIO-360-LB",
+    "TSIO-360-MB",
+    "TSIO-360-RB",
+    "TSIO-360-SB"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "TSIO-520-A",
+    "TSIO-520-AE",
+    "TSIO-520-AF",
+    "TSIO-520-B",
+    "TSIO-520-BB",
+    "TSIO-520-BE",
+    "TSIO-520-C",
+    "TSIO-520-CE",
+    "TSIO-520-D",
+    "TSIO-520-DB",
+    "TSIO-520-E",
+    "TSIO-520-EB",
+    "TSIO-520-G",
+    "TSIO-520-H",
+    "TSIO-520-J",
+    "TSIO-520-JB",
+    "TSIO-520-K",
+    "TSIO-520-KB",
+    "TSIO-520-L",
+    "TSIO-520-LB",
+    "TSIO-520-M",
+    "TSIO-520-NB",
+    "TSIO-520-P",
+    "TSIO-520-R",
+    "TSIO-520-T",
+    "TSIO-520-UB",
+    "TSIO-520-VB",
+    "TSIO-520-WB"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "TSIO-550-A",
+    "TSIO-550-B",
+    "TSIO-550-C",
+    "TSIO-550-E",
+    "TSIO-550-G",
+    "TSIO-550-K",
+    "TSIO-550-N"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "TSIOF-550-K"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "TSIOL-550-A",
+    "TSIOL-550-B",
+    "TSIOL-550-C"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-06-09": [
+  {
+   "models": [
+    "Gulfstream Aerospace LP Model Galaxy airplanes",
+    "Model Gulfstream 200 airplanes"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-07-08": [
+  {
+   "models": [
+    "PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-08-03": [
+  {
+   "models": [
+    "G-1159A"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     385,
+     398
+    ]
+   ]
+  },
+  {
+   "models": [
+    "G-1159B"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     9,
+     257
+    ]
+   ]
+  },
+  {
+   "models": [
+    "G-IV"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "GIV-X"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-11-09": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G500"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     72001,
+     72111
+    ]
+   ]
+  },
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G600"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     73001,
+     73106
+    ]
+   ]
+  }
+ ],
+ "2023-14-08": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G600"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-15-07": [
+  {
+   "models": [
+    "Air Tractor, Inc. Model AT-802"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Air Tractor, Inc. Model AT-802A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-16-06": [
+  {
+   "models": [
+    "Hamilton Sundstrand Model 14SF-17",
+    "Hamilton Sundstrand Model 14SF-19"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-18-03": [
+  {
+   "models": [
+    "DHC-3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-22-11": [
+  {
+   "models": [
+    "Embraer S.A. Model EMB-505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2023-24-02": [
+  {
+   "models": [
+    "EMB-135BJ"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     14501119,
+     14501165
+    ],
+    [
+     "",
+     14501167,
+     14501215
+    ],
+    [
+     "",
+     14501217,
+     14501236
+    ]
+   ]
+  }
+ ],
+ "2023-25-02": [
+  {
+   "models": [
+    "PA-46-350P"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     4636811,
+     4636814
+    ],
+    [
+     "",
+     4636816,
+     4636829
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-46-500TP"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     4697692,
+     4697700
+    ]
+   ]
+  },
+  {
+   "models": [
+    "PA-46-600TP"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     4698224,
+     4698240
+    ],
+    [
+     "",
+     4698242,
+     4698274
+    ]
+   ]
+  }
+ ],
+ "2023-26-05": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-24"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-02-01": [
+  {
+   "models": [
+    "EC225LP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-04-02": [
+  {
+   "models": [
+    "R22",
+    "R22 Alpha",
+    "R22 Beta",
+    "R22 Mariner"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "R44",
+    "R44 II"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "R66"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-05-04": [
+  {
+   "models": [
+    "GVII-G500"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     72001,
+     72062
+    ]
+   ]
+  },
+  {
+   "models": [
+    "GVII-G600"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     73002,
+     73043
+    ]
+   ]
+  }
+ ],
+ "2024-05-51": [
+  {
+   "models": [
+    "CT7-2E1",
+    "CT7-2F1",
+    "CT7-8A",
+    "CT7-8E",
+    "CT7-8F5"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "T700-GE-700",
+    "T701A",
+    "T701C",
+    "T701D/CC",
+    "T701D",
+    "T401",
+    "T401C",
+    "CT7-2D",
+    "CT7-2D1"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-06-14": [
+  {
+   "models": [
+    "PW1124G1-JM",
+    "PW1127G-JM",
+    "PW1127GA-JM",
+    "PW1129G-JM",
+    "PW1130G-JM",
+    "PW1133G-JM",
+    "PW1133GA-JM"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-06-51": [
+  {
+   "models": [
+    "GE Model CT7-2E1",
+    "GE Model CT7-2F1",
+    "GE Model CT7-8A",
+    "GE Model CT7-8E",
+    "GE Model CT7-8F5"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model EH-60A",
+    "Model HH-60L",
+    "Sikorsky Aircraft Corporation Model S-70",
+    "Sikorsky Aircraft Corporation Model S-70A",
+    "Sikorsky Aircraft Corporation Model S-70C",
+    "Sikorsky Aircraft Corporation Model S-70C(M)",
+    "Sikorsky Aircraft Corporation Model S-70C(M1)",
+    "Sikorsky Aircraft Corporation Model S-70M",
+    "Model UH-60A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-10-04": [
+  {
+   "models": [
+    "PA-28-181"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-28R-201"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-34-220T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "PA-44-180"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-10-12": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 407"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-10-15": [
+  {
+   "models": [
+    "Gulfstream GVII-G500"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     72001,
+     72140
+    ]
+   ]
+  },
+  {
+   "models": [
+    "Gulfstream GVII-G600"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     73001,
+     73148
+    ]
+   ]
+  }
+ ],
+ "2024-16-06": [
+  {
+   "models": [
+    "Air Tractor, Inc. Model AT-802"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Air Tractor, Inc. Model AT-802A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-23-01": [
+  {
+   "models": [
+    "Robinson Helicopter Company Model R44"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Robinson Helicopter Company Model R44 II"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-24-11": [
+  {
+   "models": [
+    "Cirrus Design Corporation Model SR20",
+    "Cirrus Design Corporation Model SR22",
+    "Cirrus Design Corporation Model SR22T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2024-25-03": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G500"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     72001,
+     72139
+    ]
+   ]
+  },
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G600"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     73001,
+     73144
+    ]
+   ]
+  }
+ ],
+ "2025-04-10": [
+  {
+   "models": [
+    "EC135P1",
+    "EC135P2",
+    "EC135P2+",
+    "EC135P3",
+    "EC135T1",
+    "EC135T2",
+    "EC135T2+/ EC635T2+",
+    "EC135T3",
+    "MBB-BK 117 C-2",
+    "MBB-BK 117 D-2",
+    "MBB-BK 117 D-3"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2025-04-13": [
+  {
+   "models": [
+    "PW1519G",
+    "PW1521G",
+    "PW1521GA",
+    "PW1521G-3",
+    "PW1524G",
+    "PW1524G-3",
+    "PW1525G",
+    "PW1525G-3",
+    "PW1919G",
+    "PW1921G",
+    "PW1922G",
+    "PW1923G",
+    "PW1923G-A"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2025-09-10": [
+  {
+   "models": [
+    "Model A109E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model A109S"
+   ],
+   "all": false,
+   "bad": true,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model A109S"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     22701,
+     22741
+    ],
+    [
+     "",
+     22743,
+     22746
+    ],
+    [
+     "",
+     22748,
+     22748
+    ]
+   ]
+  },
+  {
+   "models": [
+    "Model AW109SP"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     22201,
+     22201
+    ],
+    [
+     "",
+     22203,
+     22203
+    ],
+    [
+     "",
+     22214,
+     22362
+    ],
+    [
+     "",
+     22364,
+     22460
+    ],
+    [
+     "",
+     22462,
+     22464
+    ]
+   ]
+  }
+ ],
+ "2025-11-09": null,
+ "2025-13-01": [
+  {
+   "models": [
+    "Model 407"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 427"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2025-18-10": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2025-24-03": [
+  {
+   "models": [
+    "Airbus Helicopters EC225LP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2025-25-01": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 427"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-01-03": [
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G500"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Gulfstream Aerospace Corporation Model GVII-G600"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-03-05": [
+  {
+   "models": [
+    "Embraer S.A. Model EMB-505"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-07-08": [
+  {
+   "models": [
+    "AS355E",
+    "AS355F",
+    "AS355F1",
+    "AS355F2",
+    "AS355N",
+    "AS355NP"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-07-12": [
+  {
+   "models": [
+    "AS350B",
+    "AS350BA",
+    "AS350B1",
+    "AS350B2",
+    "AS350B3",
+    "AS350D"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-08-10": [
+  {
+   "models": [
+    "Airbus Helicopters Deutschland Model EC135"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "MBB-BK 117 helicopters"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 429 helicopters"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Bell Textron Inc. Model 412 helicopters"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-10-04": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 407"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-12-01": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-12-07": [
+  {
+   "models": [
+    "Model 787-8"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 787-9"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  },
+  {
+   "models": [
+    "Model 787-10"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-13-51": [
+  {
+   "models": [
+    "GVIII-G700"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     87002,
+     87049
+    ],
+    [
+     "",
+     87053,
+     87053
+    ],
+    [
+     "",
+     87076,
+     87076
+    ]
+   ]
+  },
+  {
+   "models": [
+    "GVIII-G800"
+   ],
+   "all": false,
+   "bad": false,
+   "ranges": [
+    [
+     "",
+     88002,
+     88014
+    ]
+   ]
+  }
+ ],
+ "2026-14-07": [
+  {
+   "models": [
+    "Bell Textron Canada Limited Model 407"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-15-07": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd Model PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-15-12": [
+  {
+   "models": [
+    "Pilatus Aircraft Ltd. Model PC-12/47E"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ],
+ "2026-19-06": [
+  {
+   "models": [
+    "Tecnam P2006T"
+   ],
+   "all": true,
+   "bad": false,
+   "ranges": []
+  }
+ ]
+}
