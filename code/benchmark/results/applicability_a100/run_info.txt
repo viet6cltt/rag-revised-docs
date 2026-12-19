@@ -1,0 +1,27 @@
+=== bat dau Sat Dec 19 16:07:30 UTC 2026
+GPU 0: NVIDIA A100 80GB PCIe (UUID: GPU-6a5b32be-1b0f-f1f2-e205-9a50925be936)
+GPU memory (MiB): 81920
+Name: vllm
+Version: 0.35.0
+=== qwen2.5-7b bat dau Sat Dec 19 16:07:31 UTC 2026
+=== qwen2.5-7b ket thuc Sat Dec 19 16:11:10 UTC 2026, exit 0
+=== qwen2.5-32b bat dau Sat Dec 19 16:11:10 UTC 2026
+=== qwen2.5-32b ket thuc Sat Dec 19 16:36:28 UTC 2026, exit 0
+=== xong toan bo Sat Dec 19 16:36:28 UTC 2026
+Initializing a V1 LLM engine (v0.35.0)
+qwen2.5-7b: OK - 9 dieu kien, 1278 luot, 2 luot khong doc duoc
+KET LUAN: DU KET QUA
+=== xong toan bo Sat Dec 19 16:36:28 UTC 2026
+# Lan chay lai co mo ta su co (--with-topic)
+=== bat dau Sat Dec 19 17:15:41 UTC 2026
+GPU 0: NVIDIA A100 80GB PCIe (UUID: GPU-b8f441b3-dbd5-e893-df6e-07e3e72e5f24)
+GPU memory (MiB): 81920
+Version: 0.35.0
+=== qwen2.5-7b-topic bat dau Sat Dec 19 17:15:41 UTC 2026
+=== qwen2.5-7b-topic ket thuc Sat Dec 19 17:18:57 UTC 2026, exit 0
+=== qwen2.5-32b-topic bat dau Sat Dec 19 17:18:57 UTC 2026
+=== qwen2.5-32b-topic ket thuc Sat Dec 19 17:23:59 UTC 2026, exit 0
+qwen2.5-32b-topic: OK - 3 dieu kien, 426 luot, 0 luot khong doc duoc, with_topic=True
+qwen2.5-7b-topic: OK - 3 dieu kien, 426 luot, 0 luot khong doc duoc, with_topic=True
+KET LUAN: DU KET QUA
+=== xong toan bo Sat Dec 19 17:24:00 UTC 2026

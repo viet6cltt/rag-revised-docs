@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "model": "Qwen/Qwen2.5-32B-Instruct",
+  "engine": "vllm",
+  "thinking": false,
+  "max_chars": 6000,
+  "max_tokens": 1024,
+  "with_topic": true,
+  "conditions": [
+   "appl/plain",
+   "gold/plain",
+   "gold/neg"
+  ]
+ },
+ "summary": {
+  "appl/plain": {
+   "n": 142,
+   "trong_dai_dung": 69,
+   "n_trong": 71,
+   "ngoai_dai_dung": 71,
+   "n_ngoai": 71,
+   "khong_doc_duoc": 0,
+   "cap_dung_ca_hai": 69,
+   "cap_ap_dung_ca_hai": 0,
+   "n_cap": 71,
+   "ngoai_dai_dung[sat ngoai dai]": "40/40",
+   "ngoai_dai_dung[trong AD khac]": "31/31"
+  },
+  "gold/plain": {
+   "n": 142,
+   "trong_dai_dung": 70,
+   "n_trong": 71,
+   "ngoai_dai_dung": 71,
+   "n_ngoai": 71,
+   "khong_doc_duoc": 0,
+   "cap_dung_ca_hai": 70,
+   "cap_ap_dung_ca_hai": 0,
+   "n_cap": 71,
+   "ngoai_dai_dung[sat ngoai dai]": "40/40",
+   "ngoai_dai_dung[trong AD khac]": "31/31"
+  },
+  "gold/neg": {
+   "n": 142,
+   "trong_dai_dung": 69,
+   "n_trong": 71,
+   "ngoai_dai_dung": 70,
+   "n_ngoai": 71,
+   "khong_doc_duoc": 0,
+   "cap_dung_ca_hai": 68,
+   "cap_ap_dung_ca_hai": 1,
+   "n_cap": 71,
+   "ngoai_dai_dung[sat ngoai dai]": "40/40",
+   "ngoai_dai_dung[trong AD khac]": "30/31"
+  }
+ }
+}
