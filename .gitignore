@@ -1,0 +1,21 @@
+# Chỉ đưa lên mã nguồn, dữ liệu câu hỏi, kết quả và hai file PDF cuối kỳ.
+/*
+!/.gitignore
+!/README.md
+!/code/
+!/bao-cao/
+/bao-cao/*
+!/bao-cao/23020173_PhanVanViet_BaoCao_DuAnCongNghe.pdf
+!/bao-cao/23020173_PhanVanViet_Slides_DuAnCongNghe.pdf
+
+# Không bao giờ đưa lên: token, khóa API
+kaggle/
+kaggle-package/
+**/kaggle-token/
+**/key.txt
+**/access_token
+.env
+
+# File sinh ra khi chạy
+__pycache__/
+*.pyc
